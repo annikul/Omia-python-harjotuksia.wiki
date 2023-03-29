@@ -7,9 +7,22 @@ Terminaalissa
 
 -Jos edessä on PS C:\Windows tai vastaavaa se koskee vain Windows käyttäjiä.
 
-Visual Studio Code venv-ympäristö
+Visual Studio Code 
 
 | Mac | Windows | Huomioitavaa |
 |--|--|--|
 bin | Scripts
 activate | Activate.ps1 | Macissa ei tarvitse aktivoida erikseen
+ls | dir
+
+Terminaali
+| Komento | Tekee |
+|--|--|
+python3 [manage.py](http://manage.py/) runserver | Serveri päälle
+control + c | Serveri pois päältä
+python3 -m venv venv | Luo virtuaaliympäristön venv
+python3 [manage.py](http://manage.py/) makemigrations |
+pip install pillow | Kirjasto kuvien käsittelyyn
+pip freeze > requirements.txt | Tekee requirements.txt tiedoston
+
+
