@@ -11,5 +11,5 @@ Visual Studio Code venv-ympäristö
 
 | Mac | Windows | Huomioitavaa |
 |--|--|--|
-| bin | Scripts |
-| activate | Activate.ps1 | Macissa ei tarvitse aktivoida erikseen |
+bin | Scripts
+activate | Activate.ps1 | Macissa ei tarvitse aktivoida erikseen
