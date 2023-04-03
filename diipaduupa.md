@@ -1,9 +1,10 @@
 -Deserialization of JSON tarkoittaa lukea json tiedostoa
 
-Terminaalissa 
+Terminaalissa liikutaan eri kansiotasojen välillä tai käynnistetään haluttuja tiedostoja:
 - Yksi piste ( . ) tarkoittaa että haetaan tästä hakemistosta missä ollaan. 
 - Kaksi pistettä ( .. ) tarkoittaa että haetaan yhdestä ylemmästä hakemistosta. 
-- Kenoviiva ( / ) tarkoittaa ??
+- 2x Kaksi pistettä ( ../../) tarkoittaa että haetaan ylemmän tason ylemmästä tasosta.
+- Kenoviiva ( / ) tarkoittaa itsessään kansion vaihtamista
 
 -Jos edessä on PS C:\Windows tai vastaavaa se koskee vain Windows käyttäjiä.
 
