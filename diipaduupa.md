@@ -22,7 +22,7 @@ Terminaali
 python3 [manage.py](http://manage.py/) runserver | Serveri päälle
 control + c | Serveri pois päältä
 python3 -m venv venv | Luo virtuaaliympäristön venv
-python3 [manage.py](http://manage.py/) makemigrations |
+python3 [manage.py](http://manage.py/) makemigrations | Suorittaa tietokantamuutokset
 pip install pillow | Kirjasto kuvien käsittelyyn
 pip freeze > requirements.txt | Tekee requirements.txt tiedoston
 
