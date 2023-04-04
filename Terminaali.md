@@ -3,6 +3,11 @@ Terminaalissa liikutaan eri kansio tasojen välillä tai käynnistetään halutt
 - Kaksi pistettä ( .. ) tarkoittaa että haetaan yhdestä ylemmästä hakemistosta. 
 - 2x Kaksi pistettä ( ../../) tarkoittaa että haetaan ylemmän tason ylemmästä tasosta.
 - Kenoviiva ( / ) tarkoittaa itsessään kansion vaihtamista
+- cd ..     mitä tarkottaa??
+- ls    mitä tarkottaa??
+- ls -la     mitä tarkottaa??
+- pwd     mitä tarkottaa??
+- whoami    mitä tarkottaa??
 
 Terminaali
 | Missä | Komento | Tekee |
