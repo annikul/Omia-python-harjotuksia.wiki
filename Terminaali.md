@@ -17,14 +17,13 @@ activate | Activate.ps1 | Macissa ei tarvitse aktivoida erikseen
 ls | dir
 
 Terminaali
-| Komento | Tekee |
-|--|--|
-python3 [manage.py](http://manage.py/) runserver | Serveri päälle
-control + c | Serveri pois päältä
-python3 -m venv venv | Luo virtuaaliympäristön venv
-python3 manage.py makemigrations | Skannaa Modelseista lisätyt kentät ja muodostaa migraatiotiedoston sekä Suorittaa tietokantamuutokset
-pip install pillow | Asentaa python kirjaston kuvien käsittelyyn
-import pillow | tuodaan pillow kirjasto (moduli) käytettäväksi koodiin
-pip freeze > requirements.txt | Tekee requirements.txt tiedoston
-
+| Missä | Komento | Tekee |
+|--|--|--|
+Python | python3 manage.py runserver | Serveri päälle
+Python | control + c | Serveri pois päältä
+Python | python3 -m venv venv | Luo virtuaaliympäristön venv
+Python | pip install pillow | Asentaa python kirjaston kuvien käsittelyyn
+Python | import pillow | tuodaan pillow kirjasto (moduli) käytettäväksi koodiin
+Python | pip freeze > requirements.txt | Tekee requirements.txt tiedoston
+Django | python3 manage.py makemigrations | Skannaa Modelseista lisätyt kentät ja muodostaa migraatiotiedoston sekä Suorittaa tietokantamuutokset
 
