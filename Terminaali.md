@@ -13,5 +13,7 @@ Python | python3 -m venv venv | Luo virtuaaliympäristön venv
 Python | pip install pillow | Asentaa python kirjaston kuvien käsittelyyn
 Python | import pillow | tuodaan pillow kirjasto (moduli) käytettäväksi koodiin
 Python | pip freeze > requirements.txt | Tekee requirements.txt tiedoston
+Python | tree | Näyttää koko tiedosto puun. Näet kuinka syvällä olet puussa
+Python | brew install tree | Jos puuta ei löydy tee tämä ensiksi
 Django | python3 manage.py makemigrations | Skannaa Modelseista lisätyt kentät ja muodostaa migraatiotiedoston sekä Suorittaa tietokantamuutokset
 
