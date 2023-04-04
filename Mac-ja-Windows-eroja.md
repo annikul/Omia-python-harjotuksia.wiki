@@ -1,3 +1,5 @@
+-Jos edessä on PS C:\Windows tai vastaavaa se koskee vain Windows käyttäjiä.
+
 Visual Studio Code 
 
 | Mac | Windows | Huomioitavaa |
