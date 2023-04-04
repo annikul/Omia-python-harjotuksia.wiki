@@ -23,8 +23,8 @@ Funktion määritteleminen | def-avainsana | `def`
 Funktioden nimeäminen | Tärkeää että se on kuvaava, silloin ohjelmaa on helpompi ymmärtää | Helpompi ymmärtää `def laskeika(syntymavuosi)` vs `def output(input)`
 Funktioiden paluuarvo | Kun sinulla on jotain hyödyllistä tekevä funktio, sen tuloksia voi käyttää muussa ohjelmassa | `print(hae_auto(muuttuja))`
 
-| Käsite | Merkitys |
-|--|--|
+| Käsite | Merkitys | Esimerkki |
+|--|--|--|
 Funktio | Sen jälkeen ei tarvitse kirjoittaa koko lohkoa uudelleen aina tarvittaessa
 Kuinka funktiota käytetään | Funktiota kutsuttaessa kirjoitetaan funktion nimi ja sulkeet
 Parametrit ovat vähän kuin | Funktioille kuuluvia muuttujia
