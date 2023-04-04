@@ -2,7 +2,7 @@
 
 Visual Studio Code 
 
-| Käyttö  Mac | Windows | Huomioitavaa |
+| Käyttö | Mac | Windows | Huomioitavaa |
 |--|--|--|--|
 Venv | bin | Scripts
 Venv | activate | Activate.ps1 | Macissa ei tarvitse aktivoida erikseen
