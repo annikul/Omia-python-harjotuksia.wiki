@@ -4,6 +4,7 @@ Terminaali
 Python | cd |  |
 Python | cd |  |
 Python | cd |  |
+Python | cd |  |
 Python | ls |  |
 Python | ls -la |  |
 Python | pwd |  |
