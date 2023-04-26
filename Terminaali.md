@@ -1,26 +1,6 @@
 Terminaali
 | Missä | Komento | Tekee |
 |--|--|--|
-Python | cd |  |
-Python | cd |  |
-Python | cd |  |
-Python | cd |  |
-Python | ls |  |
-Python | ls -la |  |
-Python | pwd |  |
-Python | whoami |  |
-
-
-
-Terminaalissa liikutaan eri kansio tasojen välillä tai käynnistetään haluttuja tiedostoja:
-- Yksi piste ( . ) tarkoittaa että haetaan tästä hakemistosta missä ollaan. 
-- Kaksi pistettä ( .. ) tarkoittaa että haetaan yhdestä ylemmästä hakemistosta. 
-- 2x Kaksi pistettä ( ../../) tarkoittaa että haetaan ylemmän tason ylemmästä tasosta.
-- Kenoviiva ( / ) tarkoittaa itsessään kansion vaihtamista
-
-Terminaali
-| Missä | Komento | Tekee |
-|--|--|--|
 Python | python3 manage.py runserver | Serveri päälle
 Python | control + c | Serveri pois päältä
 Python | python3 -m venv venv | Luo virtuaaliympäristön venv
@@ -29,5 +9,12 @@ Python | import pillow | tuodaan pillow kirjasto (moduli) käytettäväksi koodi
 Python | pip freeze > requirements.txt | Tekee requirements.txt tiedoston
 Python | tree | Näyttää koko tiedosto puun. Näet kuinka syvällä olet puussa
 Python | brew install tree | Jos puuta ei löydy tee tämä ensiksi
+Python | cd |  |
+Python | ls |  |
+Python | ls -la |  |
+Python | pwd |  |
+Python | whoami |  |
 Django | python3 manage.py makemigrations | Skannaa Modelseista lisätyt kentät ja muodostaa migraatiotiedoston sekä Suorittaa tietokantamuutokset
+
+
 
