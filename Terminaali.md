@@ -4,10 +4,11 @@ Terminaali
 Python | cd |  |
 Python | cd |  |
 Python | cd |  |
-- ls    mitä tarkottaa??
-- ls -la     mitä tarkottaa??
-- pwd     mitä tarkottaa??
-- whoami    mitä tarkottaa??
+Python | ls |  |
+Python | ls -la |  |
+Python | pwd |  |
+Python | whoami |  |
+
 
 
 Terminaalissa liikutaan eri kansio tasojen välillä tai käynnistetään haluttuja tiedostoja:
