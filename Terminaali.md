@@ -9,6 +9,8 @@ Python | import pillow | tuodaan pillow kirjasto (moduli) käytettäväksi koodi
 Python | pip freeze > requirements.txt | Tekee requirements.txt tiedoston
 Python | tree | Näyttää koko tiedosto puun. Näet kuinka syvällä olet puussa
 Python | brew install tree | Jos puuta ei löydy tee tämä ensiksi
+Python | arch | Näyttää onko käytössä ,ac (arm64) vai intel (i386) |
+Python | python -V | Kertoo mikä Python versio on käytössä  |
 Python | cd |  |
 Python | ls |  |
 Python | ls -la |  |
@@ -18,3 +20,8 @@ Django | python3 manage.py makemigrations | Skannaa Modelseista lisätyt kentät
 
 
 
+Terminaalissa liikutaan eri kansio tasojen välillä tai käynnistetään haluttuja tiedostoja:
+- Yksi piste ( . ) tarkoittaa että haetaan tästä hakemistosta missä ollaan. 
+- Kaksi pistettä ( .. ) tarkoittaa että haetaan yhdestä ylemmästä hakemistosta. 
+- 2x Kaksi pistettä ( ../../) tarkoittaa että haetaan ylemmän tason ylemmästä tasosta.
+- Kenoviiva ( / ) tarkoittaa itsessään kansion vaihtamista
