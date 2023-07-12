@@ -457,7 +457,7 @@ print(8, end='')
 print(" - ", end='')
 print(4, end='')
 print(" = ", end='')
-print(5 + 8 - 4) # Tässä ei tarvita `end=''`koska ei ole seuraavaa riviä
+print(5 + 8 - 4) # Tässä ei tarvita end='' koska ei ole seuraavaa riviä
 ```
 Ohjelma tulostaa:
 ```
@@ -651,7 +651,7 @@ Kolmas luku: # Käyttäjä antaa luvun esim. 7
 Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
 ```
 
--Apumuuttujaa luku ei välttämättä tarvita ollenkaan. Käyttäjän antamat syötteet voitaisiin lisätätä yksi kerrallaan muuttujaan summa myös seuraavasti:
+-Apumuuttujaa luku ei välttämättä tarvita ollenkaan. Käyttäjän antamat syötteet voitaisiin lisätä yksi kerrallaan muuttujaan summa myös seuraavasti:
 
 ```python
 
