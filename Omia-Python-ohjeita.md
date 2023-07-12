@@ -391,8 +391,12 @@ print('taitoihini kuuluvat')
 print(f' - {taito1} ({taso1})')
 print(f' - {taito2} ({taso2})')
 print(f' - {taito3} ({taso3})')
-
+print() # tyhjä rivi
+# Helpompi tapa tehdä:
+print(f'haen työtä, josta maksetaan palkkaa {ala}-{yla} euroa kuussa') # helpompi tapa
+# Vaikeampi tapa tehdä:
 print('haen työtä, josta maksetaan palkkaa ' + str(ala) + ('-') + str(yla) + ' euroa kuussa' )
+
 
 # Tarvittaessa jätä väli hipsu ja teksti väli esim: 'euroa = 2000-3000euroa  ja ' euroa = 2000-3000 euroa.
 ```
@@ -490,6 +494,7 @@ Ohjelma tulostaa:
 
 ## Operandit, operaattorit ja tyypit
 -Laskutoimituksen osana on yleensä operandeja ja operaattoreita:
+
 <img width="324" alt="Screenshot 2023-02-19 at 18 57 26" src="https://user-images.githubusercontent.com/122267866/219962703-8321c07b-6d13-4ec4-924e-802943f630b5.png">
 
 -Yleensä operandien tyyppi ratkaisee lopputuloksen tyypin: jos lasketaan yhteen kaksi kokonaislukua, myös tulos on kokonaisluku. Jos taas vähennetään liukuluku toisesta liukuluvusta, myös tulos on liukuluku. Itse asiassa tulos on liukuluku, jos edes yksi operandeista lausekkeessa on liukuluku.
@@ -573,7 +578,7 @@ yhteensa = luku * 5
 
 print(f'Kun kerrotaan: {luku} luvulla 5, saadaan {yhteensa}')
 
-# luku = int(input('Anna luku: ')) * 5 (jos pitäsi saada vain loppu summa niin voit tehdä kaiken yhdelle riville)
+# luku = int(input('Anna luku ')) * 5 (jos pitäsi saada vain loppu summa niin voit tehdä kaiken yhdelle riville)
 # print(luku)
 ````
 Ohjelma tulostaa:
