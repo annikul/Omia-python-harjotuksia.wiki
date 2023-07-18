@@ -674,5 +674,13 @@ Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
 -Apumuuttujaa luku ei välttämättä tarvita ollenkaan. Käyttäjän antamat syötteet voitaisiin lisätä yksi kerrallaan muuttujaan summa myös seuraavasti:
 
 ```python
+summa = 0
 
+summa += int(input('Ensimmäinen luku: ')
+summa += int(input('Toinen luku: ')
+summa += int(input('Kolmas luku: ')
+
+print (f'Lukujen summa: {summa}')
 ```
+
+
