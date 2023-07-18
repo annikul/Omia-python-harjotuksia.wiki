@@ -622,6 +622,21 @@ Kolmas luku: # Käyttäjä antaa luvun esim. 7
 Lukujen summa: 33  # Ohjelma tulostaa käyttäjän antamien lukujen summan
 ```
 
+Ohjelma käyttää neljää muuttujaa. Tässä tilanteessa tultaisiin toimeen myös vähemmällä.
+´´´python
+summa = 0
+
+luku = int(input('Ensimmäinen luku: '))
+summa = summa + luku
+
+luku = int(input('Toinen luku: '))
+summa = summa + luku
+
+luku = int(input('Kolmas luku: '))
+summa = summa + luku
+
+print(f'Lukujen summa: {summa}')
+´´´
 -Kaikki käyttäjän syötteet luetaan muuttujaan luku, jonka arvolla kasvatetaan muuttujan summa arvoa joka kerta sen jälkeen kun käyttäjältä on saatu uusi syöte.
 
 Seuraava komento siis kasvattaa muuttujassa summa olevaa arvoa muuttujan luku arvolla. Esimerkiksi jos ennen komentoa summa on 3 ja luku on 2, niin komennon suorittamisen jälkeen muuttujan summa arvona on 5.
